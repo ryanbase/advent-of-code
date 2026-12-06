@@ -10,6 +10,9 @@ ids.forEach((id) => {
   map.set(id, count + 1);
 });
 
+// Parts 1 and 2 just require sorting DESC vs ASC
+// Part 1 = b-a
+// Part 2 = a-b
 const sorted = [...map.entries()].sort((a, b) => {
   return a[1] - b[1];
 });
